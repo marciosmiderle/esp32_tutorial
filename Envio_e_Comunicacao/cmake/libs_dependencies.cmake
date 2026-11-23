@@ -5,7 +5,7 @@ FetchContent_Declare(
   LibOTA
   GIT_REPOSITORY https://github.com/marciosmiderle/libota
   GIT_TAG        main
-  #SOURCE_DIR "${CMAKE_CURRENT_SOURCE_DIR}/libraries/libota"
+  #SOURCE_DIR "${CMAKE_CURRENT_SOURCE_DIR}/../../libota"
 )
 set(LIBOTA_ENABLE_EXAMPLES false)
 
